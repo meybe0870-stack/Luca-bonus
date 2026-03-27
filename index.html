@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background: #0f0f0f;
+  color: #ffa500;
+  font-family: Arial;
+  text-align: center;
+}
+
+.box {
+  background: linear-gradient(145deg,#1a1a1a,#2a2a2a);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255,165,0,0.3);
+}
+
+.number {
+  font-size: 40px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <div>💰 ยอดโบนัสสะสม (LIVE)</div>
+  <div class="number" id="money">8,684,760.95</div>
+</div>
+
+<script>
+let value = 8684760.95;
+
+setInterval(() => {
+  let increase = Math.random() * 50;
+  value += increase;
+
+  document.getElementById("money").innerText =
+    value.toLocaleString(undefined, {minimumFractionDigits: 2});
+}, 1000);
+</script>
+
+</body>
+</html>
